@@ -53,7 +53,7 @@ https://marketinsights.algopandas.com/candlestick-patterns/
 
 ### 1. 30+ Candlestick Patterns
 
-Screen for a wide range of classic single-candle, two-candle, three-candle, and five-candle formations from a single interface.
+Screen for a wide range of classic single-candle, two-candle, three-candle, and five-candle formations from a single interface..
 
 ### 2. Bullish and Bearish Coverage
 
